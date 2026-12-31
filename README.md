@@ -11,6 +11,8 @@ Live page: https://yi-xuen.github.io/chromatic-texts/
 - **Alphabet**: one letter as a poster, with all 26 below it.
 - **Type**: renders whatever you type.
 
+Moving the mouse nudges the letters across the pixel grid, which changes their colours. On a phone, tilting does the same. iPhones ask for permission first: tap **Tilt**.
+
 The controls change the typeface (or load your own font file), colours and rendering. Settings are kept in the address, so **Copy link** shares exactly what you see. Fonts you load yourself stay in your browser and are not part of the link.
 
 ## How it works
